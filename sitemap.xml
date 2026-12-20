@@ -51,4 +51,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gangnam-damia.github.io/"/>
   </url>
 
+  <url>
+    <loc>https://gangnam-damia.github.io/recruit/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
