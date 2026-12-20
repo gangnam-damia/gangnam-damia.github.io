@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Gangnam Damia (강남 다미아 / 江南ダミア) guide site — sitemap.xml
+
+  BEFORE GOING LIVE, replace these placeholder values everywhere in this file
+  (and in the 4 HTML files + robots.txt):
+    YOUR-GITHUB-USER      -> your GitHub username
+    gangnam-damia-guide   -> your repository name
+  Example:  https://gangnam-damia.github.io/
+         -> https://my-id.github.io/gangnam-damia-guide/
+
+  If the repository is named <username>.github.io (a GitHub Pages user site),
+  drop the /gangnam-damia-guide/ path and use https://<username>.github.io/ .
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://gangnam-damia.github.io/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gangnam-damia.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gangnam-damia.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gangnam-damia.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gangnam-damia.github.io/"/>
+  </url>
+
+  <url>
+    <loc>https://gangnam-damia.github.io/ja/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gangnam-damia.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gangnam-damia.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gangnam-damia.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gangnam-damia.github.io/"/>
+  </url>
+
+  <url>
+    <loc>https://gangnam-damia.github.io/en/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gangnam-damia.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gangnam-damia.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gangnam-damia.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gangnam-damia.github.io/"/>
+  </url>
+
+  <url>
+    <loc>https://gangnam-damia.github.io/zh/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gangnam-damia.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gangnam-damia.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gangnam-damia.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gangnam-damia.github.io/"/>
+  </url>
+
+</urlset>

@@ -1,0 +1,17 @@
+# Gangnam Damia (강남 다미아 / 江南ダミア) guide site — robots.txt
+#
+# BEFORE GOING LIVE, replace the placeholder values below:
+#   YOUR-GITHUB-USER     -> your GitHub username
+#   gangnam-damia-guide  -> your repository name
+#
+# Note: crawlers only read robots.txt at the domain root.
+# - Project page (https://USER.github.io/gangnam-damia-guide/): this file at
+#   /gangnam-damia-guide/robots.txt is NOT read by search engines. Submit
+#   sitemap.xml directly in Google Search Console instead.
+# - User site (repository named USER.github.io): this robots.txt sits at the
+#   domain root and works as-is.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gangnam-damia.github.io/sitemap.xml
