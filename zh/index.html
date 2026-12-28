@@ -258,6 +258,21 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4.4vw,34px);lin
   .gd-langs a{padding:6px 7px;font-size:11.5px}
   .gd-brand{font-size:16px}
 }
+/* Year-End Countdown */
+.gd-yearend-card{display:grid;grid-template-columns:1.08fr .92fr;gap:26px;align-items:center;padding:26px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(720px 320px at 0% 0%,rgba(212,175,95,.16),transparent 62%),linear-gradient(160deg,var(--panel2),var(--panel))}
+.gd-yearend-media{margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(212,175,95,.22);position:relative;background:#0d0d11}
+.gd-yearend-media img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.gd-yearend-media figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 8px;font-size:11px;color:#d9d2c4;letter-spacing:.02em;text-align:right;background:linear-gradient(180deg,transparent,rgba(8,8,10,.8))}
+.gd-yearend-body h2{font-size:clamp(23px,3.8vw,32px)}
+.gd-yearend-body>p{color:#d8d2c6;font-size:14.5px;margin-top:12px}
+.gd-count{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.gd-count-cell{padding:14px 10px;border-radius:14px;border:1px solid var(--line);background:rgba(212,175,95,.07);text-align:center}
+.gd-count-cell b{display:block;font-family:var(--serif);font-size:clamp(24px,4vw,32px);line-height:1.15;color:var(--gold2);font-weight:600}
+.gd-count-cell span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.gd-yearend-body .gd-yearend-note{font-size:12px;color:var(--muted);margin-top:14px}
+@media (max-width:760px){
+  .gd-yearend-card{grid-template-columns:1fr;padding:18px;gap:18px}
+}
 </style>
 </head>
 <body class="">
@@ -311,6 +326,28 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4.4vw,34px);lin
     <span><span class="gd-btn-t">+82 10-4574-4231</span><span class="gd-btn-s">电话咨询</span></span>
   </a>
 </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gd-section" id="yearend">
+    <div class="wrap">
+      <div class="gd-yearend-card">
+        <figure class="gd-yearend-media">
+          <img src="../assets/yearend-v4-20261228.png" alt="夜色中的江南顶层金色VIP包厢：身穿象牙白缎面晚礼服的女性与香槟杯，窗外是飘雪的首尔夜景" width="1344" height="756" loading="lazy" decoding="async">
+          <figcaption>氛围示意图（AI生成）</figcaption>
+        </figure>
+        <div class="gd-yearend-body">
+          <p class="gd-kicker">跨年倒计时</p>
+          <h2>跨年倒计时 — 24小时营业</h2>
+          <p>在江南迎接2027年。私人KTV包厢从年末最后一夜到元旦当天24小时营业。年终聚会、和朋友一起倒数跨年，还是深夜第二场，发送人数和希望的时间，我们会通过消息确认空位和报价。</p>
+          <div class="gd-count" data-gd-cd-target="2027-01-01T00:00:00+09:00" aria-label="距离2027年1月1日（首尔时间）的倒计时">
+            <div class="gd-count-cell"><b data-gd-cd="d">3</b><span>天</span></div>
+            <div class="gd-count-cell"><b data-gd-cd="h">03</b><span>小时</span></div>
+            <div class="gd-count-cell"><b data-gd-cd="m">31</b><span>分钟</span></div>
+          </div>
+          <p class="gd-yearend-note">倒计时以首尔时间（KST）为准。本页不列价格，报价请通过消息确认。</p>
+        </div>
       </div>
     </div>
   </section>
@@ -573,6 +610,25 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4.4vw,34px);lin
       fallback();
     }
   });
+})();
+</script>
+<script>
+(function(){
+  var box = document.querySelector('[data-gd-cd-target]');
+  if(!box) return;
+  var target = Date.parse(box.getAttribute('data-gd-cd-target'));
+  if(isNaN(target)) return;
+  var ed = box.querySelector('[data-gd-cd="d"]'), eh = box.querySelector('[data-gd-cd="h"]'), em = box.querySelector('[data-gd-cd="m"]');
+  function pad(n){ return n < 10 ? '0' + n : String(n); }
+  function tick(){
+    var diff = target - Date.now();
+    if(diff <= 0){ box.style.display = 'none'; return; }
+    if(ed) ed.textContent = String(Math.floor(diff / 86400000));
+    if(eh) eh.textContent = pad(Math.floor(diff % 86400000 / 3600000));
+    if(em) em.textContent = pad(Math.floor(diff % 3600000 / 60000));
+  }
+  tick();
+  setInterval(tick, 30000);
 })();
 </script>
 <aside class="gd-rel" aria-label="首尔・江南 相关指南" style="border-top:1px solid rgba(212,175,95,.14);background:#08080a;padding:18px 16px;text-align:center;font-size:12.5px;color:#a8a195;line-height:1.9">
