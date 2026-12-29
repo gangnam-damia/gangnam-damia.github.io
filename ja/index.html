@@ -273,6 +273,14 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4.4vw,34px);lin
 @media (max-width:760px){
   .gd-yearend-card{grid-template-columns:1fr;padding:18px;gap:18px}
 }
+/* 2027 New Year Official Resources */
+.gd-res-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:880px}
+.gd-res-list a{display:flex;align-items:center;gap:12px;padding:13px 15px;border-radius:14px;border:1px solid var(--line);background:var(--panel);min-height:62px;line-height:1.4;transition:transform .15s ease,border-color .15s ease}
+.gd-res-list a:hover{transform:translateY(-2px);border-color:var(--gold)}
+.gd-res-list .gd-ico{flex:none;width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(212,175,95,.13);color:var(--gold2);font-size:9.5px;font-weight:800;letter-spacing:.02em}
+.gd-res-list .gd-res-t{display:block;font-size:14.5px;font-weight:700;line-height:1.4;color:var(--text)}
+.gd-res-list .gd-res-s{display:block;font-size:11.5px;line-height:1.45;color:var(--muted);letter-spacing:.02em;margin-top:1px}
+@media (max-width:760px){.gd-res-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body class="">
@@ -552,6 +560,30 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(24px,4.4vw,34px);lin
   </a>
 </div>
         <p class="gd-id-note">ご希望の日時・人数・ドリンクのご希望をお送りください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="gd-section" id="official-resources">
+    <div class="wrap">
+      <div class="gd-sec-head">
+        <p class="gd-kicker">2027年 新春</p>
+        <h2>2027年 新春ガイド・公式リンク</h2>
+        <p>2027年のお正月をソウルでお過ごしの方へ。江南駅近くのプライベートカラオケの公式ガイド・ページはこちらです。</p>
+      </div>
+      <div class="gd-res-list">
+        <a href="https://gangnam-night-guide.tistory.com/2" target="_blank" rel="noopener">
+          <span class="gd-ico">GUIDE</span>
+          <span><span class="gd-res-t">2027年 新春ガイド</span><span class="gd-res-s">gangnam-night-guide.tistory.com/2</span></span>
+        </a>
+        <a href="https://privatenote.kr/ja/" target="_blank" rel="noopener">
+          <span class="gd-ico">WEB</span>
+          <span><span class="gd-res-t">公式予約ページ</span><span class="gd-res-s">privatenote.kr/ja/</span></span>
+        </a>
+        <a href="https://gangnamkaraokeguide.com/ja/" target="_blank" rel="noopener">
+          <span class="gd-ico">AREA</span>
+          <span><span class="gd-res-t">江南エリアガイド</span><span class="gd-res-s">gangnamkaraokeguide.com/ja/</span></span>
+        </a>
       </div>
     </div>
   </section>
